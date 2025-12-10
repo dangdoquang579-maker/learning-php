@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập 3.1 - Đăng nhập</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        .container {
+            width: 300px;
+            margin: 50px auto;
+        }
+        #message {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Đăng nhập</h2>
+
+    <label>Username:</label><br>
+    <input type="text" id="username"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="password"><br><br>
+
+    <button onclick="validateLogin()">Đăng nhập</button>
+
+    <!-- Thẻ div hiển thị message -->
+    <div id="message"></div>
+</div>
+
+<script>
+    function validateLogin() {
+        var username = document.getElementById("username").value;
+        var password = document.getElementById("password").value;
+        var message = document.getElementById("message");
+
+        if (username === "" || password === "") {
+            message.innerHTML = "Vui lòng nhập đầy đủ username và password!";
+            message.style.color = "red";
+        } else {
+            message.innerHTML = "Thành công!";
+            message.style.color = "green";
+        }
+    }
+</script>
+
+</body>
+</html>
